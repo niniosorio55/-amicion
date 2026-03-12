@@ -1,0 +1,20 @@
+2026/03/12-17:45:08.460 32f4 Reusing MANIFEST C:\Users\User\Documents\PLanillas marino\whassat\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/12-17:45:08.461 32f4 Recovering log #239
+2026/03/12-17:45:08.510 32f4 Reusing old log C:\Users\User\Documents\PLanillas marino\whassat\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000239.log 
+2026/03/12-17:45:17.220 17d8 Level-0 table #248: started
+2026/03/12-17:45:17.242 17d8 Level-0 table #248: 1084336 bytes OK
+2026/03/12-17:45:17.246 17d8 Delete type=0 #239
+2026/03/12-17:45:17.470 17d8 Compacting 1@1 + 5@2 files
+2026/03/12-17:45:17.507 17d8 Generated table #249@1: 26650 keys, 2182149 bytes
+2026/03/12-17:45:17.535 17d8 Generated table #250@1: 2740 keys, 2158222 bytes
+2026/03/12-17:45:17.568 17d8 Generated table #251@1: 14725 keys, 2200000 bytes
+2026/03/12-17:45:17.613 17d8 Generated table #252@1: 37558 keys, 2212302 bytes
+2026/03/12-17:45:17.665 17d8 Generated table #253@1: 92109 keys, 2074594 bytes
+2026/03/12-17:45:17.665 17d8 Compacted 1@1 + 5@2 files => 10827267 bytes
+2026/03/12-17:45:17.668 17d8 compacted to: files[ 0 0 5 0 0 0 0 ]
+2026/03/12-17:45:17.668 17d8 Delete type=2 #241
+2026/03/12-17:45:17.668 17d8 Delete type=2 #242
+2026/03/12-17:45:17.668 17d8 Delete type=2 #243
+2026/03/12-17:45:17.668 17d8 Delete type=2 #244
+2026/03/12-17:45:17.668 17d8 Delete type=2 #245
+2026/03/12-17:45:17.669 17d8 Delete type=2 #248
